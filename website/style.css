@@ -1,0 +1,30 @@
+.container {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+.heading,
+.header h3 {
+  color: blue;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+.header ul {
+  list-style: none;
+  display: flex;
+}
+.header li {
+  width: 60px;
+}
+.header li a {
+  text-decoration: none;
+}
+.footer{
+    margin-top: 70px;
+}
+.footer ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
