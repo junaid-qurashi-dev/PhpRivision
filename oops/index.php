@@ -9,10 +9,10 @@ class Mathoperation
     {
         echo "dddddd";
     }
-    // public function __construct()
-    // {
-    //     echo "Hello";
-    // }
+    public function __construct()
+    {
+        echo "Hello";
+    }
 }
 
 $p1 = new Mathoperation();
